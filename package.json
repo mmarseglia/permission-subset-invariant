@@ -1,0 +1,10 @@
+{
+  "name": "permission-subset-invariant",
+  "version": "1.0.0",
+  "description": "A tiny JavaScript walkthrough of the permission subset invariant: derived permissions are subsets of their parent by construction.",
+  "type": "module",
+  "scripts": {
+    "start": "node demo.js"
+  },
+  "license": "MIT"
+}
