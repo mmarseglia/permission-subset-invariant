@@ -48,3 +48,7 @@ You'll see three sections: a derived permission that can't exceed its parent, a 
 ## An experiment to try next
 
 Add a *negated* permission — "everything **except** deletes" — to both models. In the function model it's a one-line constraint, `(env) => env.action !== "delete"`, and `derive` keeps working untouched. In the list model, ask yourself how `deriveByList` would even check that a child list is a subset of "everything except deletes." That difficulty is the point: the function approach never has to answer the question.
+
+## References
+
+- [ACM Queue: https://queue.acm.org/detail.cfm?id=3819084](https://queue.acm.org/detail.cfm?id=3819084)
